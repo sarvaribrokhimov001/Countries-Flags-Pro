@@ -39,7 +39,6 @@ searchInput.addEventListener("input", function () {
             result.push(countries[i]);
         }
     }
-
     showCountry(result);
 });
 
@@ -57,6 +56,5 @@ selectRegion.addEventListener("change", function () {
             result.push(countries[i]);
         }
     }
-
     showCountry(result);
 });
